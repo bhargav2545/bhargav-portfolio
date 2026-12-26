@@ -35,19 +35,5 @@ The workflow configures Vite's base path from the repository name, so the projec
 - i18n helpers under `src/i18n/`
 - WebGL / GLSL under `src/three/` where applicable
 
-## Credits & Attribution
 
-This project was created and designed by David Heckhoff.
 
-If you use this project or substantial parts of its source code as a base for your own portfolio or work, attribution must be preserved.
-
-Please keep:
-
-- existing credit comments in the source code
-- this attribution section in the README
-- a visible reference to the original project/repository in derivative works
-
-Original portfolio:
--> https://david-hckh.com
-
-Commercial reuse or redistribution of substantial portions of this project without permission is prohibited.
